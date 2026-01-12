@@ -1,0 +1,35 @@
+POST http://localhost:3000/auth/register
+Content-Type: application/json
+
+{
+    "username": "testd",
+    "password":"123"
+}
+
+
+###
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{
+    "username": "rishik",
+    "password":"123"
+}
+
+###
+
+GET http://localhost:3000/tweet/
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6NywiaWF0IjoxNzY4MTExNjU4LCJleHAiOjE3NjgxOTgwNTh9.cl4sxK7HOspRIcWQzwYR5vjwXHM6zAq_rX6sGPnpt2c
+
+###
+POST http://localhost:3000/tweet/tweets
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzY4MTEyOTA0LCJleHAiOjE3NjgxOTkzMDR9.cb92xrM9iixfG1Tte8SwdS9Rb44FwvmvMx1miVtWOqU
+
+{
+  "tweet": "Hello this is my first tweet 🚀"
+}
+
+###
+DELETE http://localhost:3000/tweet/tweets/1
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzY4MTEyOTA0LCJleHAiOjE3NjgxOTkzMDR9.cb92xrM9iixfG1Tte8SwdS9Rb44FwvmvMx1miVtWOqU

@@ -1,0 +1,260 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Base body */
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1f1f1f, #0b0b0b);
+}
+
+/* Auth layout */
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Auth card */
+.container {
+  width: 420px;
+  padding: 40px;
+  background: #111;
+  border-radius: 14px;
+  box-shadow: 0 0 30px rgba(0, 255, 180, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.container input {
+  height: 55px;
+  padding: 0 15px;
+  font-size: 18px;
+  background: #1a1a1a;
+  color: #e0e0e0;
+  border: 1px solid #333;
+  border-radius: 8px;
+  outline: none;
+}
+
+.container input:focus {
+  border-color: #00ffc8;
+  box-shadow: 0 0 8px rgba(0, 255, 200, 0.5);
+}
+
+.primary {
+  height: 55px;
+  font-size: 18px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #00ffc8, #00bfa6);
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 255, 200, 0.35);
+}
+
+.popup {
+  padding: 10px;
+  background: #1e293b;
+  color: #f87171;
+  border-radius: 6px;
+  text-align: center;
+}
+
+/* ---------------- HOME ---------------- */
+
+.home {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: white;
+}
+
+.topbar {
+  height: 60px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #1f2933;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(10px);
+  position: fixed;
+  width: 100%;
+  top: 0;
+}
+
+.top-user {
+  position: absolute;
+  left: 20px;
+  color: #00ffc8;
+  font-weight: bold;
+}
+
+.topbar h2 {
+  margin: auto;
+  color: #00ffc8;
+}
+
+.topbar button {
+  position: absolute;
+  right: 20px;
+  background: transparent;
+  border: 1px solid #00ffc8;
+  color: #00ffc8;
+  padding: 6px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.feed {
+  flex: 1;
+  margin-top: 60px;
+  margin-bottom: 100px;
+  padding: 20px;
+  overflow-y: auto;
+  max-width: 700px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.tweet-card {
+  background: #0b0b0b;
+  border: 1px solid #1f2933;
+  border-radius: 14px;
+  padding: 14px;
+  margin-bottom: 14px;
+}
+
+.tweet-header {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.tweet-header b {
+  color: #00ffc8;
+}
+
+.tweet-text {
+  margin-top: 8px;
+  font-size: 15px;
+}
+
+.tweet-box {
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.7);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid #1f2933;
+  padding: 14px;
+  display: flex;
+  justify-content: center;
+}
+
+.tweet-box-inner {
+  width: 100%;
+  max-width: 700px;
+  display: flex;
+  gap: 12px;
+}
+
+.tweet-box textarea {
+  flex: 1;
+  height: 60px;
+  border-radius: 12px;
+  padding: 12px;
+  resize: none;
+  background: #0b0b0b;
+  color: white;
+  border: 1px solid #262626;
+  outline: none;
+}
+
+.tweet-box button {
+  background: linear-gradient(135deg, #00ffc8, #00bfa6);
+  border: none;
+  padding: 0 22px;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.image-upload {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  cursor: pointer;
+  color: #00ffc8;
+  background: #0b0b0b;
+  border: 1px solid #1f2933;
+  border-radius: 10px;
+  padding: 0 14px;
+  transition: 0.3s;
+}
+
+.image-upload:hover {
+  background: #00ffc8;
+  color: black;
+  box-shadow: 0 0 10px rgba(0,255,200,0.5);
+}
+
+.tweet-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 8px;
+}
+
+.icon-btn {
+  background: none;
+  border: none;
+  color: #aaa;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.icon-btn:hover {
+  color: #00ffc8;
+}
+
+.liked {
+  color: red;
+}
+
+.delete:hover {
+  color: crimson;
+}
+
+.feed::-webkit-scrollbar {
+  width: 6px;
+}
+
+.feed::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.feed::-webkit-scrollbar-thumb {
+  background: #1f2933;
+  border-radius: 10px;
+}
+
+.feed::-webkit-scrollbar-thumb:hover {
+  background: #00ffc8;
+}
+
+
