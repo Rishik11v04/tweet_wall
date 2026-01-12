@@ -1,9 +1,7 @@
-node_modules
+node_modules/
 # Keep environment variables out of version control
 .env
 
-/generated/prisma
+.tweet.db
 
-/generated/prisma
 
-/generated/prisma
